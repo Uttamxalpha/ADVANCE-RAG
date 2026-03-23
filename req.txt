@@ -1,0 +1,5 @@
+huggingface_hub
+langchain
+langchain-core
+langchain-community
+ipykernel
